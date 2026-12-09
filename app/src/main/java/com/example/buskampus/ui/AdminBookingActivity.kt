@@ -21,7 +21,7 @@ class AdminBookingActivity : BaseListActivity() {
 
         tvJudul.text = "Daftar Booking"
         tvInfo.visibility = View.VISIBLE
-        tvInfo.text = "Ketuk booking untuk setujui, tolak, atau tandai lunas."
+        tvInfo.text = "Ketuk booking untuk menyetujui, menolak, atau tandai lunas."
 
         btnAksi1.visibility = View.VISIBLE
         btnAksi1.text = "Filter: Semua"
