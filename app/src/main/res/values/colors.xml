@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- DAMRI UNSRI Brand Colors -->
+    <color name="damri_navy">#14347A</color>
+    <color name="damri_navy_dark">#0E2456</color>
+    <color name="damri_blue">#1E4EB8</color>
+    <color name="damri_blue_soft">#EAF0FA</color>
+    <color name="damri_yellow">#F7C627</color>
+    <color name="damri_yellow_dark">#E0AE0B</color>
+    <color name="damri_yellow_soft">#FEF7DC</color>
+
+    <!-- Neutral & Surface Colors -->
+    <color name="bg_screen">#F4F7FC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="stroke_card">#E2E8F0</color>
+    <color name="text_primary">#0F2454</color>
+    <color name="text_secondary">#5B6B8C</color>
+    <color name="text_muted">#8A97B0</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_success">#15803D</color>
+    <color name="status_success_soft">#DCFCE7</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_danger">#DC2626</color>
+    <color name="status_danger_soft">#FEE2E2</color>
+    <color name="status_info">#1D4ED8</color>
+</resources>

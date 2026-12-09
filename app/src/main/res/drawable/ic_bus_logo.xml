@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Outer rounded square badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,2 L50,2 C56.6,2 62,7.4 62,14 L62,50 C62,56.6 56.6,62 50,62 L14,62 C7.4,62 2,56.6 2,50 L2,14 C2,7.4 7.4,2 14,2 Z" />
+
+    <!-- Subtle yellow bottom-right chevron accent -->
+    <path
+        android:fillColor="#F7C627"
+        android:pathData="M42,62 L62,42 L62,50 C62,56.6 56.6,62 50,62 Z" />
+
+    <!-- Navy top-left chevron stripe -->
+    <path
+        android:fillColor="#1E4EB8"
+        android:pathData="M2,14 C2,7.4 7.4,2 14,2 L24,2 L2,24 Z" />
+
+    <!-- Bus roof -->
+    <path
+        android:fillColor="#14347A"
+        android:pathData="M18,13 L46,13 C49.3,13 52,15.7 52,19 L52,44 C52,46.2 50.2,48 48,48 L16,48 C13.8,48 12,46.2 12,44 L12,19 C12,15.7 14.7,13 18,13 Z" />
+
+    <!-- Yellow destination header bar -->
+    <path
+        android:fillColor="#F7C627"
+        android:pathData="M22,16 L42,16 C42.8,16 43.5,16.7 43.5,17.5 C43.5,18.3 42.8,19 42,19 L22,19 C21.2,19 20.5,18.3 20.5,17.5 C20.5,16.7 21.2,16 22,16 Z" />
+
+    <!-- Windshield -->
+    <path
+        android:fillColor="#EAF0FA"
+        android:pathData="M16,22 L48,22 L48,34 L16,34 Z" />
+
+    <!-- Windshield center pillar -->
+    <path
+        android:fillColor="#14347A"
+        android:pathData="M31.2,22 L32.8,22 L32.8,34 L31.2,34 Z" />
+
+    <!-- Left & Right Headlights -->
+    <path
+        android:fillColor="#F7C627"
+        android:pathData="M16,39.5 A2.5,2.5 0 1,1 21,39.5 A2.5,2.5 0 1,1 16,39.5 Z" />
+    <path
+        android:fillColor="#F7C627"
+        android:pathData="M43,39.5 A2.5,2.5 0 1,1 48,39.5 A2.5,2.5 0 1,1 43,39.5 Z" />
+
+    <!-- Front Grille -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,38.5 L39,38.5 C39.6,38.5 40,39 40,39.5 C40,40 39.6,40.5 39,40.5 L25,40.5 C24.4,40.5 24,40 24,39.5 C24,39 24.4,38.5 25,38.5 Z" />
+
+    <!-- Wheels -->
+    <path
+        android:fillColor="#0E2456"
+        android:pathData="M16,48 L22,48 L22,52 C22,53.1 21.1,54 20,54 L18,54 C16.9,54 16,53.1 16,52 Z" />
+    <path
+        android:fillColor="#0E2456"
+        android:pathData="M42,48 L48,48 L48,52 C48,53.1 47.1,54 46,54 L44,54 C42.9,54 42,53.1 42,52 Z" />
+</vector>
